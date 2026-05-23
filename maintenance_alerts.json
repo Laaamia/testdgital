@@ -1,0 +1,66 @@
+[
+  {
+    "device_id": "esp2_rfid",
+    "timestamp": "2026-05-21T22:25:28.895158",
+    "failure_predicted": false,
+    "failure_type": "none",
+    "failure_proba": 0.5,
+    "degradation_score": 0.5,
+    "time_to_failure_min": null,
+    "severity": "warning",
+    "recommendations": [
+      "V\u00e9rifier la ventilation autour de esp2_rfid",
+      "R\u00e9duire la fr\u00e9quence d'envoi MQTT pour diminuer la charge"
+    ],
+    "rule_triggered": "HDF_WARNING: temperature=42.0\u00b0C",
+    "trend": {
+      "degrading": false,
+      "slope_temp": 0.0,
+      "slope_cpu": 0.0
+    }
+  },
+  {
+    "device_id": "esp2_rfid",
+    "timestamp": "2026-05-21T22:25:32.962596",
+    "failure_predicted": true,
+    "failure_type": "HDF",
+    "failure_proba": 0.85,
+    "degradation_score": 0.8,
+    "time_to_failure_min": null,
+    "severity": "critical",
+    "recommendations": [
+      "V\u00e9rifier la ventilation autour de esp2_rfid",
+      "R\u00e9duire la fr\u00e9quence d'envoi MQTT pour diminuer la charge",
+      "Tendance de d\u00e9gradation d\u00e9tect\u00e9e \u2014 surveiller de pr\u00e8s",
+      "Envisager le remplacement pr\u00e9ventif du board"
+    ],
+    "rule_triggered": "HDF: temperature=46.0\u00b0C d\u00e9passe seuil critique",
+    "trend": {
+      "degrading": true,
+      "slope_temp": 3.4,
+      "slope_cpu": 0.0
+    }
+  },
+  {
+    "device_id": "esp2_rfid",
+    "timestamp": "2026-05-21T22:25:37.022415",
+    "failure_predicted": true,
+    "failure_type": "HDF",
+    "failure_proba": 0.85,
+    "degradation_score": 0.8,
+    "time_to_failure_min": null,
+    "severity": "critical",
+    "recommendations": [
+      "V\u00e9rifier la ventilation autour de esp2_rfid",
+      "R\u00e9duire la fr\u00e9quence d'envoi MQTT pour diminuer la charge",
+      "Tendance de d\u00e9gradation d\u00e9tect\u00e9e \u2014 surveiller de pr\u00e8s",
+      "Envisager le remplacement pr\u00e9ventif du board"
+    ],
+    "rule_triggered": "HDF: temperature=48.0\u00b0C d\u00e9passe seuil critique",
+    "trend": {
+      "degrading": true,
+      "slope_temp": 3.2,
+      "slope_cpu": 0.0
+    }
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "maintenance": {
+    "esp2_rfid": {
+      "severity": "critical",
+      "failure_type": "HDF",
+      "failure_proba": 0.85,
+      "degradation_score": 0.8,
+      "time_to_failure_min": null,
+      "last_updated": "2026-05-21T22:25:37.022415"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "model_file": "maintenance_model.pkl",
+  "scaler_file": "maintenance_scaler.pkl",
+  "feature_names": [
+    "air_temperature_k",
+    "process_temperature_k",
+    "rotational_speed_rpm",
+    "torque_nm",
+    "tool_wear_min",
+    "delta_temp",
+    "power_proxy",
+    "wear_torque"
+  ],
+  "feature_mapping": {
+    "air_temperature_k": "temperature (DHT11 ESP8266-ENV)",
+    "process_temperature_k": "cpu_temp (RPi /sys/class/thermal)",
+    "rotational_speed_rpm": "rfid_rate × 60 (ESP2 RFID lectures/min)",
+    "torque_nm": "cpu_load × 100 (RPi charge CPU normalisée)",
+    "tool_wear_min": "uptime_min (board uptime en minutes)"
+  },
+  "thresholds": {
+    "proba_warning": 0.45,
+    "proba_critical": 0.7
+  },
+  "failure_types": {
+    "0": "none — board en bonne santé",
+    "1": "HDF — Heat Dissipation Failure (surchauffe)",
+    "2": "TWF — Tool Wear Failure (uptime excessif)",
+    "3": "PWF — Power/Signal Failure (RFID silence)",
+    "4": "OSF — Overstrain Failure (CPU + chaleur)",
+    "5": "RNF — Random Failure (anomalie non classifiée)"
+  }
+}
